@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="92" viewBox="0 0 70 92">
+  <g id="Scroll_Down" data-name="Scroll Down" transform="translate(-925.5 -985)">
+    <text id="Scroll_Down-2" data-name="Scroll Down" transform="translate(960.5 1073)" fill="#252525" font-size="12" font-family="Poppins-Light, Poppins" font-weight="300"><tspan x="-34" y="0">Scroll Down</tspan></text>
+    <g id="Group_829" data-name="Group 829">
+      <path id="Path_599" data-name="Path 599" d="M22.884,20.444l-4.919,4.919a.534.534,0,1,1-.756-.756L21.219,20.6H3.04a.54.54,0,1,1,0-1.079H21.2L17.194,15.51a.522.522,0,0,1,0-.756.559.559,0,0,1,.771,0l4.919,4.919a.511.511,0,0,1,.154.385A.577.577,0,0,1,22.884,20.444Z" transform="translate(979.793 1001.962) rotate(90)" fill="#104470"/>
+      <g id="Ellipse_18" data-name="Ellipse 18" transform="translate(930 985)" fill="none" stroke="#104470" stroke-width="1">
+        <circle cx="30" cy="30" r="30" stroke="none"/>
+        <circle cx="30" cy="30" r="29.5" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,3126 @@
+@media screen and (max-width: 1920px) and (min-width: 1900px) {
+    .luxury-btn2 {
+        top: 75%;
+        right: 22rem;
+    }
+
+    .first-img {
+        left: 9rem;
+    }
+
+    .section-para-1 {
+        width: 45%;
+    }
+
+    .second-img.my-2-image {
+        left: 70rem;
+        /* right: 0rem; */
+        width: 41%;
+    }
+
+    .s1-p {
+        width: 64%;
+    }
+
+    button#myBtn11 {
+        margin-top: 31rem;
+        margin-left: 46rem;
+    }
+
+    /* .slide-box .box2 img {
+        height: 593px;
+    } */
+    .box1 {
+        width: 50%;
+        align-items: left;
+        display: flex;
+        margin-bottom: 1.8rem;
+        margin-top: 1.4rem;
+        justify-content: left;
+        z-index: 9999;
+        position: relative;
+    }
+}
+
+@media screen and (max-width: 1830px) {
+    #myBtnthankyou {
+        margin-right: 7rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 87rem;
+        margin-top: -58rem;
+    }
+
+    .slider-side-text-1 {
+        margin-top: 7rem;
+    }
+
+    .slider-side-text-3 {
+        margin-top: 2rem;
+    }
+
+    .slider-side-text-3 {
+        margin-top: 3rem;
+    }
+}
+
+@media screen and (max-width: 1800px) {
+    #wellbeing-section .owl-nav {
+        margin-left: 87rem;
+        margin-top: -54rem;
+    }
+
+    .slider-side-text {
+        margin-left: 33rem;
+        margin-top: 5rem;
+    }
+
+    button#myBtn {
+        width: 258px;
+    }
+
+    #nav-directions-tab {
+        width: 36%;
+    }
+
+    .view-flex {
+        column-gap: 5rem;
+    }
+
+    button#myBtn11 {
+        margin-top: 35rem;
+    }
+
+    .first-img {
+        top: 47rem;
+        left: 5rem;
+    }
+
+    .second-img.my-2-image {
+        top: 42rem;
+        right: 0rem;
+        width: 30%;
+        left: 60rem;
+    }
+
+    button#myBtndirections {
+        margin-top: -7rem;
+    }
+
+    .desk-numb {
+        font-size: 8rem;
+    }
+
+    .l-box p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 1700px) {
+    #wellbeing-section .owl-nav {
+        margin-left: 77rem;
+        margin-top: -51rem;
+    }
+
+    .banner-text {
+        /* width: 71%; */
+        z-index: -1 !important;
+        position: fixed;
+        /* bottom: 0%; */
+        top: 2rem;
+        /* left: 14.5%; */
+    }
+
+    .view-flex {
+        column-gap: 4rem;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        right: -2.5rem;
+    }
+
+    .second-img.my-2-image {
+        top: 43rem;
+        /* right: -64rem; */
+    }
+
+    #house-section .owl-carousel {
+        margin-top: 18rem !important;
+    }
+
+    #house-section .tab-pane {
+        padding-top: 1rem;
+    }
+
+    .slider-side-text-3 {
+        margin-top: 0rem;
+    }
+
+    .first-img {
+        top: 47rem;
+        left: 2rem;
+    }
+
+    .luxury-btn2 {
+        right: 16rem;
+    }
+
+    .resp-arrow {
+        width: 80%;
+    }
+
+    .text1 {
+        padding-right: 26rem;
+    }
+
+    #configuration {
+        padding: 5rem 3rem;
+    }
+
+    .main-tab-head {
+        font-size: 3rem;
+    }
+
+    button#myBtndirections {
+        margin-top: -7rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 81rem;
+        margin-top: -51rem;
+    }
+
+    .slider-side-text {
+        margin-right: -35rem;
+        font-size: 4rem;
+    }
+
+    .slider-side-text-1 {
+        margin-top: 6rem;
+        margin-right: -39rem;
+        font-size: 3rem;
+    }
+
+    .slider-side-text-3 {
+        margin-top: 0rem;
+    }
+
+    .slider-side-text-2 {
+        margin-top: -5rem;
+    }
+
+    .slider-side-text {
+        margin-right: -34rem;
+        font-size: 3rem;
+        margin: -top;
+        margin-top: 7rem;
+    }
+
+    .s1-bg {
+        height: 91px;
+    }
+
+    .l-box p {
+        font-size: 0.9rem;
+    }
+
+    footer p.text-left.w-50 {
+        width: 66% !important;
+    }
+
+    button#myBtn {
+        width: 217px;
+        font-size: 0.8rem;
+    }
+
+    #experience-section {
+        padding: 0rem 5rem;
+        padding-bottom: 12rem;
+    }
+}
+
+@media screen and (max-width: 1650px) {
+    .slider-side-text {
+        margin-left: 31rem;
+    }
+
+    .slider-side-text {
+        margin-left: 29rem;
+    }
+}
+
+@media screen and (max-width: 1600px) {
+    .box1 {
+        margin-top: 1.1rem;
+    }
+
+    .slider-side-text-1 {
+        margin-top: 6rem;
+        margin-right: -37rem;
+    }
+
+    .slider-side-text-1 {
+        margin-top: 6rem;
+        margin-right: -37rem;
+    }
+
+    .text-part {
+        width: 65%;
+        padding-right: 2rem;
+    }
+
+    .section-header1 {
+        font-size: 2rem;
+    }
+
+    .architect-section {
+        padding-bottom: 15rem;
+    }
+
+    .section-para-1 {
+        width: 45%;
+        font-size: 0.9rem
+    }
+
+    .first-img {
+        top: 47rem;
+        left: 4rem;
+    }
+
+    #configuration {
+        padding: 5rem 3rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 74rem;
+        margin-top: -48rem;
+    }
+
+    button#myBtndirections {
+        margin-top: -9rem;
+    }
+
+    .first-img img,
+    .second-img img {
+        width: 420px;
+    }
+
+    .second-img.my-2-image {
+        top: 46rem;
+        /* right: -57rem; */
+        left: 54rem;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .box1 {
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .desk-numb {
+        font-size: 5rem;
+    }
+
+    .slider-side-text {
+        margin-left: 27rem;
+    }
+
+    .s-l {
+        width: 76%;
+    }
+
+    .luxury-btn1 {
+        z-index: 9;
+    }
+
+    .view-flex {
+        column-gap: 3rem;
+    }
+
+    .view-second-head {
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+    #configuration .main-tab-head sub {
+        bottom: -1.5em;
+        left: -2.5em;
+        font-size: 1.2rem;
+    }
+
+    .main-tab-head {
+        font-size: 2.5rem;
+    }
+
+    #wellbeing-section {
+        padding-left: 1rem;
+    }
+
+    .section-header1 {
+        font-size: 2rem;
+    }
+
+    .first-img {
+        top: 49rem;
+        left: 7rem;
+        z-index: 99999999999999;
+    }
+
+    .directions-text-part {
+        font-size: 5rem;
+    }
+
+    .gap-3 {
+        column-gap: 2rem;
+        padding-right: 1rem;
+    }
+
+    #wellbeing-section {
+        /* height: 2591px; */
+    }
+
+    button#myBtn11 {
+        margin-top: 31rem;
+    }
+
+    button#myBtn11 img {
+        width: 79%;
+    }
+
+    .s1-p {
+        width: 74%;
+        margin: 3rem auto;
+    }
+
+    .section-header {
+        color: #104470;
+        font-size: 2.5rem;
+    }
+
+    .section-para {
+        font-size: 0.8rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 73rem;
+        margin-top: -46rem;
+    }
+
+    .resp-arrow {
+        width: 69px;
+    }
+
+    .first-img img {
+        width: 75%;
+    }
+
+    .second-img img {
+        width: 82%;
+    }
+
+    .luxury-btn2 {
+        right: 14rem;
+    }
+
+    .second-img.my-2-image {
+        top: 51rem;
+        /* width: 100%; */
+        /* right: -53rem; */
+    }
+
+    .slider-side-text-1 {
+        margin-top: 5rem;
+        margin-right: -34rem;
+    }
+
+    .slider-side-text {
+        margin-right: -32rem;
+    }
+
+    .text1 {
+        padding-right: 16rem;
+    }
+
+    .slider-side-text-2 {
+        margin-top: -2rem;
+    }
+
+    .slider-side-text-3 {
+        margin-top: 2rem;
+    }
+
+    #nav-directions-tab {
+        width: 46%;
+        margin: auto;
+        /* left: 30%; */
+        margin-top: 3rem;
+    }
+}
+
+@media screen and (max-width: 1420px) {
+    .slider-side-text-1 {
+        margin-top: 5rem;
+        margin-right: -32rem;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    #experience-section .d-flex.align-items-start.poppin-font {
+        column-gap: 1rem;
+    }
+
+    .desk-numb {
+        font-size: 4rem;
+        bottom: 0rem;
+    }
+
+    .slider-side-text {
+        margin-left: 25rem;
+    }
+
+    .slide-box img {
+        height: auto;
+    }
+
+    .footer p.text-left {
+        font-size: 0.85rem;
+    }
+
+    .l-box p {
+        font-size: 0.8rem;
+    }
+
+    .s-l {
+        width: 79%;
+    }
+
+    .l-box {
+        height: 207px;
+    }
+
+    #configuration {
+        padding: 5rem 2rem;
+    }
+
+    .text-part {
+        width: 85%;
+        padding-right: 2rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 64rem;
+        margin-top: -44rem;
+    }
+
+    .first-img {
+        top: 49rem;
+        left: 4rem;
+    }
+
+    .second-img.my-2-image {
+        top: 53rem;
+        /* right: -52rem; */
+        left: 49rem;
+    }
+
+    .luxury-btn2 {
+        right: 12rem;
+    }
+
+    #configuration .main-tab-head sub {
+        bottom: -1.5em;
+        left: -2.2em;
+        font-size: 0.8rem;
+    }
+
+    .main-tab-head {
+        font-size: 1.5rem;
+    }
+
+    .view-flex {
+        column-gap: 4rem;
+    }
+
+    #directions-section .main-tab-head {
+        font-size: 2rem;
+    }
+
+    #wellbeing-section .section-header {
+        color: #104470;
+        font-size: 3rem;
+    }
+
+    #wellbeing-section {
+        /* height: 2459px; */
+    }
+
+    footer p.text-left.w-50 {
+        width: 94% !important;
+    }
+
+    #experience-section .nav-pills .nav-link {
+        font-size: 1rem;
+    }
+
+    #experience-section .nav-pills .nav-link img {
+        width: 3rem;
+    }
+
+    #experience-section {
+        padding: 0rem 5rem;
+        padding-bottom: 7rem;
+    }
+
+    .box1 img {
+        height: auto;
+    }
+
+    .slider-side-text-1,
+    .slider-side-text {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .slide-box .box2 img {
+        height: auto;
+    }
+
+    .thankyou-section p {
+        padding-right: 6rem;
+    }
+
+    #house-section .s1-p {
+        width: 61%;
+    }
+
+    .luxury-btn2 {
+        right: 10rem;
+    }
+
+    .slider-side-text {
+        margin-left: 23rem;
+    }
+
+    .s-l {
+        width: 88%;
+    }
+
+    .gap-3 {
+        padding-right: 1rem;
+    }
+
+    .first-img img {
+        width: 70%;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 61rem;
+        margin-top: -38rem;
+    }
+
+    .gap-3 {
+        column-gap: 2rem;
+        padding-right: 1rem;
+        flex-wrap: wrap;
+    }
+
+    button#myBtn11 {
+        margin-top: 16rem;
+        margin-left: 41rem;
+    }
+
+    .section-para-1 {
+        font-size: 0.9rem;
+        color: #252525;
+        font-weight: 300;
+        width: 50%;
+    }
+
+    .section-header1 {
+        padding-top: 8rem;
+    }
+
+    .main-tab-head {
+        font-size: 2.2rem;
+    }
+
+    .view-second-head {
+        font-size: 1.1rem;
+    }
+
+    .view-first-head {
+        font-size: 1rem;
+    }
+
+    .view-flex {
+        column-gap: 3rem;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        right: -2rem;
+    }
+
+    .view-second-head-2 {
+        font-size: 1.175rem;
+    }
+
+    .slider-side-text {
+        margin-right: -27rem;
+        font-size: 2rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -28rem;
+        font-size: 2rem;
+    }
+
+    .s-t-1 .text1 {
+        /* margin-top: -9rem!important; */
+    }
+
+    .text1 {
+        padding-right: 16rem;
+        font-size: 1.2rem;
+    }
+
+    #experience-section .nav-pills .nav-link {
+        font-size: 1.1rem;
+    }
+
+    .luxury-flex {
+        column-gap: 5rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 63rem;
+        margin-top: -43rem;
+    }
+}
+
+@media screen and (max-width: 1200px) and (min-width: 991px) {
+    .banner-text {
+        /* left: 14.2%; */
+        top: 4rem;
+    }
+
+    .directions-text-part {
+        margin-top: 9rem;
+    }
+
+    .view-flex {
+        column-gap: 1rem;
+    }
+
+    #experience-section .nav-pills .nav-link,
+    #experience-section .nav-pills .nav-link.active {
+        width: 80%;
+    }
+
+    #experience-section .d-flex.align-items-start.poppin-font {
+        column-gap: 1rem;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        right: -1rem;
+    }
+
+    .expirence-img {
+        margin-top: -15rem;
+    }
+
+    .gap-3 {
+        padding-right: 0rem;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .thankyou-section p {
+        padding-right: 1rem;
+    }
+
+    .thankyou-section h2 {
+        font-size: 2.5rem;
+        padding-bottom: 2rem;
+        padding-right: 0rem;
+    }
+
+    .thankyou-section p {
+        padding-right: 2rem;
+        font-size: 1.7rem;
+    }
+
+    .me-3 {
+        margin-right: 1rem !important;
+        width: 45%;
+    }
+
+    #experience-section .nav-pills .nav-link,
+    #experience-section .nav-pills .nav-link.active {
+        width: 88%;
+    }
+
+    .slide-box img {
+        height: auto;
+    }
+
+    .box1 {
+        margin-top: 0.85rem;
+        margin-bottom: 0.85rem;
+    }
+
+    .wellbeing-section .slide-box {
+        width: 92%;
+        margin-left: -10rem;
+    }
+
+.footer {
+    padding: 15px 30px 85px;
+}
+
+    .footer p.text-left {
+        font-size: 0.8rem;
+    }
+
+    button#myBtn {
+        margin-top: 1rem;
+    }
+
+    .main-tab-head {
+        font-size: 1.58rem;
+    }
+
+    #configuration .main-tab-head sub {
+        bottom: -1.5em;
+        font-size: 1rem;
+        left: -2em;
+    }
+
+    .desk-numb {
+        font-size: 4rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -25rem;
+    }
+
+    .section-header1 {
+        padding-top: 7rem;
+    }
+
+    #wellbeing-section {
+        padding: 2rem;
+        background-size: 100% 100%;
+        padding-bottom: 26rem;
+    }
+
+    button#myBtn11 {
+        margin-top: 22rem;
+        margin-left: 31rem;
+    }
+
+    #experience-section {
+        padding: 0rem 2rem;
+        padding-bottom: 7rem;
+    }
+
+    .main-tab-head {
+        font-size: 2rem;
+    }
+
+    #configuration {
+        padding: 2rem 1rem;
+        background: white;
+    }
+
+    .second-img.my-2-image {
+        top: 55rem;
+        right: -45rem;
+    }
+
+    .luxury-btn2 {
+        right: 9rem;
+    }
+
+    .first-img {
+        top: 51rem;
+        left: 1rem;
+    }
+
+    .first-img img {
+        width: 72%;
+    }
+
+    #nav-directions-tab {
+        width: 51%;
+        margin: auto;
+        /* left: 26%; */
+        margin-top: 3rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 57rem;
+        margin-top: -38rem;
+    }
+}
+
+@media screen and (max-width: 1150px) {
+    .slider-side-text {
+        margin-left: 22rem;
+    }
+
+    .luxury-btn2 {
+        right: 8rem;
+    }
+}
+
+@media screen and (max-width: 1130px) {
+    button#myBtn11 {
+        margin-top: 22rem;
+        margin-left: 28rem;
+    }
+
+    button#myBtn11 img {
+        width: 59%;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .view-first-head {
+        font-size: 0.9rem;
+    }
+
+    #house-section .s1-p {
+        width: 66%;
+        font-size: 0.8rem;
+    }
+
+    .s1-bg {
+        height: 111px;
+    }
+
+    button#myBtn11 {
+        margin-top: 18rem;
+        margin-left: 27rem;
+    }
+
+    .gap-3 {
+        column-gap: 2rem;
+        padding-right: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    .desk-numb {
+        font-size: 4rem;
+        bottom: 0rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.55rem;
+        top: -2.2em;
+    }
+
+    .first-img img {
+        width: 65%;
+    }
+
+    .second-img.my-2-image {
+        top: 59rem;
+        right: -37rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -28rem;
+        font-size: 2rem;
+    }
+
+    .section-header {
+        font-size: 2rem;
+    }
+
+    .slider-side-text {
+        margin-right: -23rem;
+        font-size: 2rem;
+        margin-left: 21rem;
+        margin-top: 6rem;
+    }
+
+    .text1 {
+        padding-right: 16rem;
+        font-size: 1.2rem;
+        padding-left: 0rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -23rem;
+    }
+
+    .section-para-1 {
+        font-size: 1rem;
+    }
+
+    #experience-section {
+        padding: 0rem 3rem;
+        padding-bottom: 6rem;
+    }
+
+    #wellbeing-section .section-header {
+        color: #104470;
+        font-size: 2.5rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 51rem;
+        margin-top: -31rem;
+    }
+
+    #wellbeing-section {
+        /* height: 2280px; */
+        padding-right: 0rem;
+        padding-bottom: 25rem;
+    }
+
+    .section-header1 {
+        font-size: 3rem;
+        padding-top: 7rem;
+    }
+
+    .view-flex {
+        width: 100%;
+    }
+
+    .info1.w-50.text-start {
+        width: 15% !important;
+    }
+
+    .view-second-head-2 {
+        font-size: 0.8rem;
+    }
+
+    .main-tab-head {
+        font-size: 1.1rem;
+    }
+
+    #configuration .main-tab-head sub {
+        bottom: -1.5em;
+        left: -1.2rem;
+        font-size: 0.65rem;
+    }
+
+    p.view-second-sub-head {
+        text-align: left;
+        font-size: 0.55rem;
+        font-weight: 500;
+    }
+
+    .view-second-head {
+        font-size: 0.8rem;
+        text-align: left;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 48rem;
+        margin-top: -31rem;
+    }
+}
+
+@media screen and (max-width: 1050px) {
+    .luxury-btn2 {
+        right: 8rem;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        column-gap: 2rem;
+    }
+
+    .box1 {
+        margin-top: 0.72rem;
+        margin-bottom: 0.9rem;
+    }
+
+    #experience-section .section-header1 {
+        color: #104470;
+        font-size: 2rem;
+    }
+
+    .text-part {
+        width: 93%;
+        padding-right: 2rem;
+    }
+
+    .view-second-head-2 {
+        font-size: 0.9rem;
+    }
+
+    .section-header1 {
+        font-size: 2.5rem;
+    }
+
+    #directions-section .main-tab-head {
+        font-size: 1.8rem;
+    }
+
+    .slider-side-text {
+        margin-right: -13rem;
+        margin-left: 18rem;
+    }
+
+    .text1 {
+        padding-right: 9rem;
+        padding-left: 0rem;
+        font-size: 1rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -21rem;
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    button#myBtn {
+        width: 224px;
+    }
+
+    #wellbeing-section {
+        /* height: 2205px; */
+        padding-right: 0rem;
+        background-size: 100% 100%;
+    }
+
+    #myBtnheader {
+        margin-right: 1rem;
+    }
+
+    .luxury-flex {
+        column-gap: 3rem;
+    }
+
+    .section-para {
+        font-size: 0.9rem;
+    }
+
+    .directions-text-part {
+        margin-top: 8rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 45rem;
+        margin-top: -29rem;
+    }
+
+    .s-l {
+        width: 96%;
+    }
+
+    #experience-section .nav-pills {
+        width: 35%;
+    }
+
+    #experience-section .nav-pills .nav-link {
+        font-size: 1rem;
+        width: 100% !important;
+    }
+
+    button#myBtn,
+    button#myBtndirections {
+        font-size: 0.8rem;
+    }
+
+    .image-part {
+        margin-top: -7rem;
+        width: 51%;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        font-size: 1rem;
+    }
+
+    .first-img img {
+        width: 61%;
+    }
+
+    .first-img {
+        top: 53rem;
+        left: 1rem;
+    }
+
+    .second-img.my-2-image {
+        top: 52rem;
+        right: -40rem;
+    }
+
+    .luxury-btn2 {
+        right: 8rem;
+    }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1000px) {
+    .luxury-flex {
+        column-gap: 5rem;
+    }
+
+    #house-section .owl-carousel {
+        margin-top: 15rem !important;
+    }
+}
+
+@media screen and (max-width: 991px) {
+.footer {
+    padding: 15px 15px 130px;
+}
+
+    .side-numb {
+        font-size: 1.5rem;
+    }
+
+    .side-numb span {
+        font-weight: 200;
+        font-size: 1rem;
+    }
+
+    .slide-box .box2 img {
+        height: auto;
+    }
+
+    .expirence-img img {
+        height: 600px;
+    }
+
+    #house-section .tab-pane {
+        padding-top: 0rem;
+    }
+
+    .luxury-btn2 {
+        right: 11rem;
+    }
+
+    .sunriselogo {
+        width: 75px;
+    }
+
+    .luxury-btn1 {
+        right: 63.5%;
+    }
+
+    .thankyou-section {
+        background-image: url('../images/mobthankyoupage.webp');
+    }
+
+    .w-80 {
+        width: 80%;
+    }
+
+    #myBtnthankyou img {
+        width: 16px;
+    }
+
+    .thankyou-section h2 {
+        font-size: 1.8rem;
+        padding-bottom: 2rem;
+        padding-right: 0rem;
+        padding-top: 2rem;
+        width: 100%;
+        margin: auto;
+    }
+
+    .thankyou-section p {
+        font-family: 'Petrona', serif;
+        font-size: 1.5rem;
+        padding-right: 0rem;
+        width: 100%;
+        padding-bottom: 1rem;
+        margin: auto;
+    }
+
+    #myBtnthankyou {
+        display: flex;
+        float: left;
+        /* margin-right: 6rem; */
+        padding: 0.8rem 1.1rem;
+        margin: auto;
+        text-align: left;
+        /* width: 19rem; */
+        margin-top: 2rem;
+        margin-left: 0rem;
+        font-size: 1rem;
+        /* margin-left: 0rem; */
+        /* margin-right: 0rem; */
+    }
+
+    .slide-box img {
+        height: 421px;
+    }
+
+    #experience-section .d-flex.align-items-start.poppin-font {
+        column-gap: 5rem;
+    }
+
+    .info1.w-50.text-start {
+        width: 18% !important;
+    }
+
+    .view-flex .info:not(:last-child) {
+        position: relative;
+        margin-right: 6px;
+    }
+
+    .banner-text {
+        width: 78%;
+        top: 5rem;
+    }
+
+    #experience-section .section-para {
+        padding-right: 1rem;
+    }
+
+    .main-tab-head-new {
+        font-size: 1rem;
+    }
+
+    .expirence-img {
+        margin-top: -11rem;
+    }
+
+    .resp-arrow {
+        width: 53px;
+    }
+
+    button#myBtn11 img {
+        width: 56%;
+    }
+
+    .placement {
+        background-image: url('../images/Thank_You_Page-Mobile.webp');
+        background-size: 100% 100%;
+    }
+
+    .section-header1 {
+        font-size: 2rem;
+    }
+
+    #experience-section .nav-pills .nav-link {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        font-size: 0.8rem;
+    }
+
+    .show-image-button-1,
+    .show-image-button-2 {
+        width: 35px;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        font-size: 1.1rem;
+        column-gap: 2rem;
+        color: #104470;
+        text-align: right;
+    }
+
+    #experience-section .nav-pills .nav-link:not(:last-child) {
+        border-bottom: 1px solid;
+        border-radius: 0;
+        padding-bottom: 1rem;
+    }
+
+    .luxury-flex img {
+        width: 80px;
+    }
+
+    #about-aaradhya-avaan {
+        height: 96rem;
+    }
+
+    .view-second-head {
+        font-size: 0.7rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.7rem;
+        top: -1.2em;
+    }
+
+    .main-tab-head {
+        font-size: 1rem;
+    }
+
+    button#myBtndirections {
+        padding: 1rem 1rem;
+        font-size: 0.8rem;
+        margin-top: 0rem;
+        margin: auto;
+    }
+
+    .view-second-head-2 {
+        font-size: 0.8rem;
+    }
+
+    button#myBtn {
+        width: 220px;
+    }
+
+    #house-section .owl-nav img {
+        width: 26px;
+    }
+
+    .slider-side-text {
+        font-size: 1.5rem;
+    }
+
+    .custom-size {
+        width: 100px;
+    }
+
+    #wellbeing-section .section-header .mt-5 {
+        margin-top: 2rem !important;
+    }
+
+    .s1-bg {
+        height: 95px;
+    }
+
+    .text1 {
+        font-size: 1rem;
+    }
+
+    button#myBtn11 {
+        margin-top: 26rem;
+        margin-left: 23rem;
+    }
+
+    .s-t-1 .text1 {
+        margin-top: -5rem !important;
+    }
+
+    .section-para-1 {
+        font-size: 0.8rem;
+    }
+
+    #directions-section .main-tab-head {
+        font-size: 1.2rem;
+    }
+
+    .directions-text-part {
+        font-size: 3rem;
+    }
+
+    button#myBtn,
+    button#myBtndirections {
+        padding: 1rem 1rem;
+        font-size: 0.8rem;
+        margin-top: -2rem;
+    }
+
+    button#myBtndirections {
+        padding: 1rem 1rem;
+        font-size: 0.8rem;
+        margin-top: 3rem;
+        /* margin: auto; */
+        margin-left: 0;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 46rem;
+        margin-top: -29rem;
+    }
+
+    .wellbeing-section .slide-box {
+        width: 97%;
+        margin-left: -12rem;
+    }
+
+    .wellbeing-section .slide-box img {
+        height: auto;
+    }
+
+    button#myBtn {
+        margin-top: 0rem;
+    }
+
+    #myBtnheader {
+        margin-right: 2rem;
+        font-size: 0.8rem;
+    }
+
+    #experience-section .nav-pills .nav-link img {
+        width: 2rem;
+    }
+
+    .luxury-flex {
+        column-gap: 5rem;
+    }
+
+    .section-para {
+        font-size: 0.8rem;
+    }
+
+    .s1-p {
+        width: 82%;
+    }
+
+    .main-tab-head-new {
+        font-size: 1.4rem;
+    }
+
+    .section-header {
+        font-size: 2rem;
+    }
+
+    .slider-side-text {
+        margin-right: -18rem;
+    }
+
+    .slider-side-text {
+        font-size: 1.5rem;
+        margin-left: 16rem;
+    }
+
+    .box1 img {
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 988px) {
+    button#myBtn11 {
+        margin-top: 12rem;
+        margin-left: 21rem;
+    }
+}
+
+@media screen and (max-width: 905px) {
+    .slide-box .box2 img {
+        height: auto;
+    }
+
+    .box1 {
+        margin-top: 1.25rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .luxury-btn2 {
+        right: 9rem;
+        column-gap: 2rem !important;
+    }
+
+    .box1 {
+        margin-top: 0.6rem;
+        margin-bottom: 0.98rem;
+    }
+
+    .slider-side-text {
+        margin-top: 1rem;
+    }
+
+    .luxury-btn1 {
+        right: 62.5%;
+        column-gap: 2rem !important;
+    }
+
+    .wellbeing-section .slide-box {
+        width: 99%;
+        margin-left: -12rem;
+    }
+
+    .slide-box img {
+        height: 372px;
+    }
+
+    .box1 img {
+        height: auto;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 43rem;
+        margin-top: -25rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -20rem;
+        font-size: 2.3rem;
+    }
+
+    .resp-arrow {
+        width: 41px;
+    }
+
+    button#myBtn11 {
+        margin-top: 12rem;
+        margin-left: 19rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -18rem;
+        font-size: 2rem;
+        margin-top: 2rem;
+    }
+}
+
+@media screen and (max-width:767px) {
+    #collaboration-section .owl-nav {
+        display: flex;
+        text-align: center;
+        margin: auto;
+        justify-content: center;
+    }
+
+    #collaboration-section .owl-nav img {
+        width: 50%;
+    }
+
+    #collaboration-section img {
+        margin: auto;
+    }
+
+    .f-p {
+        font-size: 0.8rem;
+        padding: 0rem 9rem !important;
+    }
+
+    .s-l {
+        padding-top: 1rem;
+    }
+
+    button#myBtndirections {
+        padding: 1rem 1rem;
+        font-size: 0.8rem;
+        margin-top: 0rem;
+        margin: auto;
+    }
+
+    .mt-negative {
+        margin-top: -27rem;
+    }
+
+    .thankyou-section {
+        background-image: url('../images/mobthankyoupage.webp');
+        /* background-size: cover; */
+        height: 955px;
+    }
+
+    .w-80 {
+        width: 80%;
+    }
+
+    #myBtnthankyou img {
+        width: 19px;
+    }
+
+    .thankyou-section h2 {
+        font-size: 2.5rem;
+        padding-bottom: 2rem;
+        padding-right: 0rem;
+        padding-top: 10rem;
+        width: 80%;
+        margin: auto;
+    }
+
+    .thankyou-section p {
+        font-family: 'Petrona', serif;
+        font-size: 1.8rem;
+        padding-right: 0rem;
+        width: 68%;
+        padding-bottom: 1rem;
+        margin: auto;
+    }
+
+    #myBtnthankyou {
+        display: flex;
+        float: none;
+        /* margin-right: 6rem; */
+        padding: 0.8rem 1.1rem;
+        margin: auto;
+        /* width: 19rem; */
+        margin-top: 2rem;
+        /* margin-left: 7rem; */
+        font-size: 1.2rem;
+        /* margin-left: 7rem; */
+        /* margin-right: 0rem; */
+    }
+
+    .slider-side-text-mob {
+        font-size: 2rem;
+    }
+
+    .download-footer-btn {
+        margin-top: -6rem;
+        z-index: 990;
+        margin-bottom: 2rem;
+    }
+
+    #mob-story-slider {
+        margin-left: 0rem !important;
+    }
+
+    .modal-dialog {
+        max-width: 100%;
+    }
+
+    #experience-section .accordion-button:not(.collapsed) {
+        padding-right: 1.2rem;
+    }
+
+    .view-second-head {
+        font-size: 0.8rem;
+    }
+
+    #about-aaradhya-avaan {
+        height: 115rem;
+    }
+
+    .col-lg-4.col-sm-6.ml-lg-4.logo_left.text-sm-left.d-sm-block.d-none {
+        text-align: center;
+        width: 100%;
+    }
+
+    #about-aaradhya-avaan {
+        background-color: white;
+        background: none;
+        height: 100%;
+        background: white;
+    }
+
+    .main-tab-head {
+        font-size: 0.8rem !important;
+    }
+
+    #house-section .owl-carousel {
+        margin-top: 15rem !important;
+    }
+
+    .height-set {
+        min-height: 33rem;
+    }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+    .modal-dialog {
+        max-width: 100%;
+    }
+
+    .bg-black {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    #wellbeing-section .owl-nav {
+        margin-left: 39rem;
+        margin-top: -21rem;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .box1 {
+        margin-top: 0.5rem;
+        margin-bottom: 0.98rem;
+    }
+
+    #house-section .s1-p {
+        width: 77%;
+        font-size: 0.8rem;
+    }
+
+    .expirence-img img {
+        height: 664px;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: 38rem;
+        margin-top: -19rem;
+    }
+
+    button#myBtn11 img {
+        width: 64%;
+    }
+
+    .luxury-btn2 {
+        right: 6rem;
+        /* left: 32rem; */
+    }
+
+    #house-section .owl-nav {
+        margin-top: -5rem;
+        margin-left: 2rem;
+    }
+
+    .slider-side-text {
+        margin-right: -16rem;
+    }
+
+    .main-tab-head-new {
+        font-size: 1rem;
+    }
+
+    .slider-side-text-1 {
+        margin-right: -16.5rem;
+        font-size: 2rem;
+    }
+
+    .slider-side-text {
+        margin-right: -16rem;
+        margin-left: 14rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .scroll2 {
+        bottom: 6rem;
+    }
+
+    .scroll2:hover {
+        bottom: 5.5rem;
+    }
+
+    .footer {
+        padding-bottom: 3rem;
+    }
+
+    #myBtnheader {
+        margin-right: 2rem;
+        font-size: 0.8rem;
+        position: fixed;
+        bottom: -4px;
+        right: 0px;
+        width: 100%;
+        z-index: 9999;
+        background: #1C3D66;
+    }
+
+    #mob-story-slider {
+        padding-left: 0rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        align-items: center;
+        margin-left: 0rem;
+        padding-left: -2rem !important;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .backdrop-effect {
+        background-color: #0000005e;
+        width: 100%;
+    }
+
+    .navbar>.container-fluid {
+        display: flex;
+        flex-wrap: inherit;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    .jquery-background-video {
+        position: absolute;
+        min-width: 100%;
+        min-height: 1021px !;
+        width: auto;
+        height: 1000px;
+        height: auto;
+        /* top: 66%; */
+        left: 50%;
+        object-fit: cover;
+        transform: translate(-50%, -50%);
+    }
+
+    .btnscroll {
+        display: flex;
+        justify-content: center;
+        margin-top: -11rem;
+        /* left: 44%; */
+        z-index: 99;
+        position: absolute;
+    }
+
+    .section-header {
+        font-size: 1.7rem;
+    }
+
+    .section-para {
+        font-size: 0.85rem;
+        font-weight: 300;
+    }
+
+    .s1-p {
+        width: 79%;
+        margin-bottom: 1rem;
+        margin-top: 1rem;
+        position: sticky;
+    }
+
+    #luxury-mob-slider img,
+    #luxury-mob-slider-2 img {
+        display: block;
+        margin: auto;
+        width: 33% !important;
+    }
+
+    #luxury-mob-slider .owl-nav,
+    #luxury-mob-slider-2 .owl-nav {
+        display: flex;
+        column-gap: 0;
+        justify-content: center;
+    }
+
+    #luxury-mob-slider .owl-nav img,
+    #luxury-mob-slider-2 .owl-nav img {
+        width: 50% !important;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        font-size: 1.2rem;
+        column-gap: 0.2rem;
+        color: #104470;
+        text-align: right;
+    }
+
+    .luxury-btn2 {
+        right: 4rem;
+    }
+
+    #configuration {
+        width: 100%;
+        padding: 3rem 1rem;
+        text-align: center;
+    }
+
+    .main-tab-head {
+        font-size: 1rem;
+    }
+
+    .nav-tabs .nav-link.active .main-tab-head {
+        font-weight: 600;
+    }
+
+    #configuration .nav-tabs .nav-item.show .nav-link,
+    #configuration .nav-tabs .nav-link.active .main-tab-head {
+        border-bottom: 0.2rem solid #104470;
+        padding-bottom: 1rem;
+    }
+
+    .view-flex {
+        column-gap: 6rem;
+    }
+
+    .text-part {
+        width: 100%;
+        padding-right: 1rem;
+        text-align: left;
+    }
+
+    .view-first-head {
+        font-size: 0.9rem;
+        font-weight: 400;
+        text-align: left;
+    }
+
+    .view-second-head {
+        font-size: 1rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.7rem;
+        top: -1.05em;
+    }
+
+    #myBtn {
+        font-weight: 600;
+    }
+
+    #house-section .nav-link {
+        padding: 1rem !important;
+    }
+
+    .box1 {
+        margin-bottom: -6rem;
+        width: 100%;
+        z-index: -1;
+    }
+
+    #house-section .owl-nav {
+        margin-left: 5rem;
+        margin-top: -38rem;
+        right: 3rem;
+    }
+
+    .text1 {
+        font-size: 1.2rem;
+        font-weight: 200;
+        text-align: left;
+        padding-left: 1rem;
+        padding-right: 14rem;
+    }
+
+    .slider-side-text-mob {
+        font-size: 2rem;
+        margin-left: 0rem;
+        margin-right: 0;
+        font-weight: 100;
+        font-family: 'Poppins';
+        text-align: left;
+        margin-bottom: 0rem;
+        margin-top: -2rem;
+        color: #fff;
+    }
+
+    .box2 {
+        width: 66%;
+        border-radius: 10rem;
+        z-index: 2;
+        position: relative;
+        top: -20rem;
+        bottom: 0rem;
+        left: 5rem;
+    }
+
+    .section-header1 {
+        font-size: 1.8rem;
+        padding-top: 1rem;
+    }
+
+    .architect-section {
+        margin-top: 4rem;
+        padding-bottom: 20rem;
+    }
+
+    .section_text {
+        position: absolute;
+        width: 90%;
+        left: 4% !important;
+        top: 8%;
+    }
+
+    .section-para-1 {
+        font-size: 0.9rem;
+        width: 90%;
+    }
+
+    .section_text {
+        position: absolute;
+        width: 100%;
+        left: 0% !important;
+        background: #E5E9F0;
+        top: -25% !important;
+        padding-top: 2rem;
+    }
+
+    #directions-section .main-tab-head {
+        width: 132px;
+        display: block;
+        font-size: 1rem;
+        font-weight: 400;
+        color: #104470;
+        border: 0.1rem solid #104470;
+        padding: 0.5rem 3rem;
+        border-radius: 4rem;
+        /* margin-top: 2rem; */
+        /* width: 92px!important; */
+    }
+
+    #directions-section .nav-tabs {
+        display: flex;
+        border-bottom: 0rem;
+        column-gap: 0rem;
+        text-align: center;
+        margin: auto;
+        justify-content: center;
+    }
+
+    #directions-section .nav-tabs .nav-link.active .main-tab-head {
+        border-bottom: none;
+        color: white;
+        background: #104470;
+    }
+
+    #directions-section {
+        text-align: center;
+        background: white;
+        padding-top: 1rem;
+    }
+
+    #directions-section .tab-pane {
+        width: 90%;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+    }
+
+    .directions-p {
+        text-align: left;
+        color: #104470;
+        font-size: 1.7rem;
+        padding-top: 1rem;
+        font-weight: 500;
+        font-family: 'Harmony', sans-serif;
+    }
+
+    #directions-section img {
+        border-radius: 0.5rem;
+    }
+
+    #experience-section {
+        background-image: url(../images/soloexperiencebg.webp);
+        background-size: conver;
+        padding: 2rem 2rem;
+        padding-right: 2rem !important;
+        padding-bottom: 5rem;
+        padding-right: 3rem;
+    }
+
+    #experience-section .section-para {
+        padding-right: 0rem !important;
+        padding-bottom: 1rem;
+    }
+
+    #experience-section .accordion-button:not(.collapsed) {
+        color: #DEA16C;
+        background-color: none;
+        background: transparent;
+        box-shadow: none;
+        font-weight: 500;
+        border-bottom: 0rem;
+        font-size: 1.1rem;
+        padding-right: 1.2rem;
+    }
+
+    #experience-section .accordion-item {
+        background-color: transparent;
+        border: none;
+        border-top: 1px solid #aea9a9;
+        border-bottom: 1px solid #e4d7d7;
+    }
+
+    #experience-section .accordion-button {
+        background-color: transparent;
+    }
+
+    #experience-section .accordion-body {
+        padding: 0rem 1.25rem;
+        padding-bottom: 1rem;
+    }
+
+    #experience-section .accordion-item:last-of-type {
+        border-bottom: none;
+    }
+
+    #experience-section .accordion-button {
+        background-color: transparent;
+        font-size: 1.1rem;
+    }
+
+    button#myBtn {
+        display: flex;
+        column-gap: 0.5rem;
+        justify-content: center;
+        margin: auto;
+        margin-top: 2rem;
+    }
+
+    .accordion-button:not(.collapsed)::after {
+        background-image: url('../images/aarrrow.svg');
+        transform: rotate(0deg);
+    }
+
+    #wellbeing-section .section-header {
+        font-size: 1.7rem;
+        padding-right: 6rem;
+        padding-top: 1rem;
+    }
+
+    #wellbeing-section {
+        background: none;
+        padding-left: 2rem;
+        height: auto !important;
+        padding-bottom: 0rem;
+    }
+
+    .luxi-div {
+        background-image: url(../images/mobtreebranch.webp);
+        margin-bottom: 9rem;
+    }
+
+    .wellbeing-section .slide-box {
+        width: 94%;
+        margin-left: -2rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        /* margin-left: 14rem; */
+        margin-top: 2rem;
+    }
+
+    .last-part {
+        background-image: url('../images/last-section-mob.webp');
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        padding-left: 0rem;
+        /* height: 1378px; */
+        padding-top: 2rem;
+        padding-bottom: 28rem;
+        padding-left: 2rem;
+        margin-left: -2rem !important;
+    }
+
+    .s-l {
+        width: 100%;
+        font-size: 1rem;
+        padding-right: 1rem;
+    }
+
+    .l-box img {
+        display: block;
+        width: 28% !important;
+        margin: auto;
+    }
+
+    .l-box {
+        padding: 2rem;
+        border: 1px solid #10447040;
+        background: #ffffffbf;
+        width: 80%;
+        border-radius: 0.5rem;
+        /* margin: auto; */
+        height: 235px;
+        /* margin-top: 2rem; */
+        text-align: center;
+    }
+
+    .l-box p {
+        padding-top: 0.5rem;
+        font-size: 1rem;
+    }
+
+    .divider-here {
+        padding-top: 1.2rem !important;
+    }
+
+    #mob-story-slider .item {
+        margin-left: -2rem;
+    }
+
+    #mob-story-slider .owl-nav img {
+        width: 50px;
+    }
+
+    button#myBtn11 {
+        position: absolute;
+        /* bottom: 0; */
+        margin-top: 21rem;
+        margin-left: 15rem;
+    }
+
+    #myBtn11 img {
+        width: 155px;
+    }
+
+    .footer-flex {
+        column-gap: 0rem;
+        flex-direction: column-reverse;
+    }
+
+    #wellbeing-section {
+        height: 2336px;
+        position: relative;
+        background: white;
+    }
+}
+
+
+/* mayur css */
+
+@media screen and (max-width: 450px) {
+    #house-section .owl-carousel {
+        margin-top: 8.5rem !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 50.5%;
+        right: 71.5%;
+        column-gap: 2rem;
+    }
+
+    .luxury-btn2 {
+        top: 78%;
+        right: 1rem !important;
+        column-gap: 2.5rem !important;
+    }
+
+    #house-section .section-header {
+        padding-left: 0.8rem;
+        padding-right: 0.8rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.6rem;
+        /* top: 1.5em; */
+        /* left: -6rem; */
+    }
+
+    .main-tab-head-new {
+        font-size: 1.2rem;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 37%;
+        right: -4rem;
+        transform: translateY(-50%);
+        width: 1px;
+        height: 4rem;
+        background-color: rgb(0 0 0 / 13%);
+        right: -2rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: -2rem;
+        /* margin-top: 2rem; */
+    }
+
+    .mob-set {
+        width: 100%;
+        background: 1C3D66;
+        border-radius: 0rem;
+        margin-right: 0rem !important;
+        background-image: none !important;
+    }
+
+    .jquery-background-video-wrapper {
+        min-height: 45rem;
+    }
+
+    .banner-text {
+        width: 100%;
+        top: 1rem;
+        text-align: center;
+        /* right: 0; */
+        /* left: 0; */
+    }
+
+    .btnscroll {
+        /* left: 45%; */
+    }
+
+    .nav-tabs {
+        display: flex;
+        border-bottom: 0rem;
+        column-gap: 0.5rem;
+        justify-content: center;
+    }
+
+    .view-flex {
+        column-gap: 3rem;
+        flex-wrap: wrap;
+        justify-content: left;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .border-btm {
+        border-bottom: 1px solid #dee2e6;
+        padding-bottom: 2rem;
+    }
+
+    .fnt-sz {
+        font-size: 3rem;
+    }
+
+    .line-h {
+        line-height: 1.2rem;
+    }
+
+    .min-hght {
+        min-height: 25rem;
+    }
+
+    .s1-bg {
+        height: 117px;
+    }
+
+    #house-section .owl-nav {
+        display: flex;
+    }
+
+    .silder-text {
+        top: 35%;
+    }
+}
+
+
+/* Aakansha's css  */
+
+@media screen and (max-width: 700px) {
+    header .col-sm-6 {
+        flex: 0 0 auto;
+        width: 56%;
+    }
+
+    .f-p {
+        font-size: 0.8rem;
+        padding: 0rem 5rem !important;
+    }
+
+    #directions-section .main-tab-head {
+        width: 120px;
+        padding: 0.5rem 2rem;
+    }
+
+    .luxury-btn1 {
+        right: 55.5%;
+        column-gap: 1rem !important;
+        display: flex;
+        justify-content: right;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 51.3%;
+        right: 72.5%;
+        /* left: 0rem; */
+        column-gap: 1rem;
+    }
+
+    .luxury-btn2 {
+        top: 78%;
+        right: 1.5rem !important;
+        display: flex;
+        justify-content: right;
+        column-gap: 1rem !important;
+    }
+
+    .show-image-button-1,
+    .show-image-button-2 {
+        width: 28px;
+    }
+
+    #house-section .owl-nav {
+        margin-left: 5rem;
+        margin-top: -38rem;
+        right: 3rem;
+    }
+}
+
+@media screen and (max-width: 610px) {
+    #directions-section .main-tab-head {
+        width: 110px;
+        padding: 0.5rem 2rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header .col-sm-6 {
+        flex: 0 0 auto;
+        width: 61%;
+    }
+
+    #house-section .s1-p {
+        width: 95%;
+        font-size: 0.7rem;
+    }
+
+    #wellbeing-mob-slide .slide-box img {
+        height: 312px;
+    }
+
+    #directions-section .my-5 {
+        margin-top: 1rem !important;
+    }
+
+    .mt-negative {
+        margin-top: -21rem;
+    }
+
+    #directions-section .main-tab-head {
+        width: 91px;
+        padding: 0.5rem 1.7rem;
+    }
+
+    .download-footer-btn {
+        margin-top: -5rem;
+        z-index: 990;
+        margin-bottom: 1rem;
+    }
+
+    .footer img {
+        width: 131px;
+    }
+
+    button#myBtn11 {
+        margin-left: 9rem;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 55.3%;
+        right: 71.5%;
+    }
+
+    .luxury-btn2 {
+        top: 80%;
+        right: 1rem !important;
+        float: right;
+        text-align: right;
+        margin: auto;
+        display: flex;
+        justify-content: right;
+    }
+
+    .view-second-head {
+        font-size: 0.8rem;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        right: -1rem;
+    }
+}
+
+@media screen and (max-width: 490px) {}
+
+@media screen and (max-width: 575px) {
+    .luxury-btn1 {
+        position: absolute;
+        top: 56.3%;
+        right: 72.5%;
+    }
+
+    #house-section .owl-nav {
+        margin-left: 5rem;
+        margin-top: -30rem;
+        right: 3rem;
+    }
+
+    .view-flex {
+        column-gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: left;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    #house-section .owl-carousel {
+        margin-top: 18rem !important;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .f-p {
+        font-size: 0.8rem;
+        padding: 0rem 3rem !important;
+    }
+
+    #wellbeing-mob-slide .slide-box img {
+        height: 267px;
+    }
+
+    .mt-negative {
+        margin-top: -18rem;
+    }
+
+    .main-tab-head {
+        font-size: 0.7rem !important;
+        font-weight: 500 !important;
+    }
+
+    #directions-section .main-tab-head {
+        width: 68px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    .nav-tabs .nav-link:not(:last-child) {
+        position: relative;
+        padding-right: rem;
+    }
+
+    #myBtnthankyou {
+        display: flex;
+        float: none;
+        /* margin-right: 6rem; */
+        padding: 0.8rem 1.1rem;
+        margin: auto;
+        width: 14rem;
+        margin-top: 2rem;
+        margin-left: 7rem;
+        font-size: 1rem;
+        margin-left: 0rem;
+        /* margin-right: 0rem; */
+        margin: auto;
+        margin-top: 2rem;
+    }
+
+    .thankyou-section h2 {
+        font-size: 2.2rem;
+    }
+
+    .thankyou-section p {
+        font-size: 1.4rem;
+        width: 60%;
+    }
+
+    .section-header {
+        font-size: 1.7rem;
+        padding: 0rem 1rem;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        right: 0.5rem;
+    }
+
+    .section-para-1 {
+        font-size: 0.7rem;
+        width: 90%;
+    }
+
+    #house-section .s1-p {
+        width: 100%;
+        font-size: 0.8rem;
+        padding: 0rem 1rem;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 59.3%;
+        right: 72.5%;
+    }
+
+    .luxury-btn2 {
+        top: 81%;
+        right: 0.3rem !important;
+        column-gap: 0.5rem !important;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        font-size: 0.8rem;
+    }
+
+    .sunriselogo {
+        width: 70px;
+    }
+
+    .show-image-button-1,
+    .show-image-button-2 {
+        width: 22px;
+    }
+
+    .view-flex {
+        column-gap: 0rem;
+    }
+
+    .footer p.text-left {
+        font-size: 0.7rem;
+    }
+
+    .footer img {
+        width: 120px;
+    }
+
+    .view-second-head {
+        font-size: 0.75rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.5rem;
+        top: 1.5em;
+        left: -5rem;
+    }
+
+    .mob-second {
+        /* margin-top: -6rem; */
+        position: absolute;
+        right: 1rem;
+        top: -1rem;
+    }
+
+    .l-box img {
+        display: block;
+        width: 51% !important;
+    }
+
+    .l-box p {
+        padding-top: 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    button#myBtn11 img {
+        width: 50%;
+    }
+
+    #house-section .owl-nav {
+        margin-left: 5rem;
+        margin-top: -38rem;
+        right: 1rem;
+    }
+
+    .fnt-sz {
+        font-size: 2rem;
+    }
+
+    .slider-side-text-mob {
+        font-size: 2rem;
+    }
+
+    .text-start.line-h {
+        font-size: 0.8rem;
+    }
+
+    button#myBtn11 {
+        margin-top: 18rem;
+        margin-left: 4rem;
+    }
+
+    .box1 {
+        margin-bottom: -2rem;
+    }
+
+    .slider-side-text-mob {
+        font-size: 1.9rem;
+    }
+
+    #configuration .tab-content {
+        width: 100%;
+        padding: 0 !important;
+    }
+
+    .view-first-head {
+        font-size: 0.7rem;
+        font-weight: 400;
+        text-align: left;
+        margin-bottom: 0rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .view-second-head {
+        font-size: 0.7rem;
+        width: 7rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.6rem;
+        top: -11px;
+        right: 0;
+        left: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #house-section .owl-carousel {
+        margin-top: 20rem !important;
+    }
+}
+
+@media screen and (max-width: 410px) {
+    .view-second-head {
+        font-size: 0.6rem;
+        width: 7rem;
+    }
+
+    #house-section .owl-carousel {
+        margin-top: 22rem !important;
+    }
+
+    .view-second-head sup {
+        font-size: 0.5rem;
+        top: -0.8em;
+        left: 0rem;
+    }
+
+    .view-second-head-2 {
+        font-size: 0.7rem;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 76.3%;
+        /* top: 60%; */
+        /* top: 60%; */
+        right: 59.5%;
+    }
+
+    .luxury-btn2 {
+        top: 90%;
+        right: 3rem !important;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .luxury-btn1 {
+        top: 63.2%;
+        right: 72.5%;
+        column-gap: 0.5rem !important;
+    }
+
+    .sunriselogo {
+        width: 60px;
+    }
+
+    .luxury-btn2 {
+        top: 82%;
+        right: 0.5rem !important;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .view-flex .info:not(:last-child) {
+        position: relative;
+        margin-right: -4px;
+    }
+
+    .main-tab-head-new {
+        font-size: 1.1rem;
+    }
+
+    .view-flex {
+        column-gap: 1rem;
+    }
+
+    .section-header {
+        font-size: 1.2rem;
+        padding: 0rem 1rem;
+    }
+
+    .section-para {
+        font-size: 0.7rem;
+        font-weight: 300;
+    }
+
+    .s1-p {
+        width: 86%;
+    }
+
+    #house-section .section-header {
+        font-size: 1.2rem;
+    }
+
+    #house-section .s1-p {
+        width: 100%;
+        font-size: 0.7rem;
+        padding: 0rem 1rem;
+    }
+
+    div#sunrise-mob-slide {
+        margin-top: 0.5rem;
+    }
+
+    .sm-c1 {
+        width: 169px;
+        height: 60px;
+    }
+
+    .sm-c2 {
+        height: 62px;
+    }
+
+    .wellbeing-section .slide-box {
+        width: 94%;
+        margin-left: -1rem;
+    }
+
+    #experience-section {
+        padding-bottom: 3rem;
+    }
+
+    #wellbeing-mob-slide .slide-box img {
+        height: 100% !important;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        right: 0.2rem;
+    }
+
+    #wellbeing-section .section-header {
+        font-size: 1.7rem;
+        padding-right: 0rem;
+        padding-top: 0rem;
+    }
+
+    .mt-negative {
+        margin-top: -13rem;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 0.5rem 0rem;
+    }
+
+    .thankyou-section h2 {
+        padding-top: 0rem;
+    }
+
+    .thankyou-section {
+        height: 900px
+    }
+
+    .slide-box img {
+        height: auto;
+    }
+
+    .thankyou-section h2 {
+        font-size: 2rem;
+    }
+
+    .download-footer-btn {
+        margin-top: -4rem;
+        z-index: 990;
+        margin-bottom: 0rem;
+    }
+
+    #directions-section .main-tab-head {
+        width: 62px;
+        padding: 0.5rem 0.7rem;
+    }
+
+    #configuration {
+        width: 100%;
+        padding: 3rem 0rem;
+        text-align: center;
+    }
+
+    .view-second-head {
+        font-size: 0.7rem;
+        width: 8rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.4rem;
+        top: -1.5em;
+        right: 0;
+        left: 0;
+    }
+
+    .mob-second {
+        /* margin-top: -6rem; */
+        position: absolute;
+        right: 2rem;
+        top: -2.1rem;
+    }
+
+    .fnt-sz {
+        font-size: 1.5rem;
+        right: 0;
+    }
+
+    #house-section .owl-nav {
+        margin-left: 5rem;
+        margin-top: -27rem;
+        right: 1rem;
+    }
+
+    .bg-black {
+        width: 100%;
+    }
+
+    button#myBtn11 {
+        margin-top: 18rem;
+        margin-left: 2rem;
+    }
+
+    #wellbeing-section .owl-nav {
+        margin-left: -1rem;
+        margin-top: 1rem;
+    }
+
+    .l-box p {
+        padding-top: 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .l-box img {
+        display: block;
+        width: 51% !important;
+    }
+
+    #configuration img {
+        padding: 1rem;
+        /* width: 3rem; */
+    }
+
+    .view-second-head {
+        font-size: 0.6rem;
+        width: 7rem;
+        padding-left: 0rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .text-part {
+        width: 100%;
+        padding-right: 0.5rem;
+        padding-left: 0.5rem;
+        text-align: left;
+    }
+
+    button#myBtn {
+        width: auto;
+        padding: 0.1rem 0.1rem !important;
+        padding-left: 1rem !important;
+    }
+
+    button#myBtn,
+    button#myBtndirections {
+        padding: 1rem 1rem;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.7rem;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    #house-section .owl-nav {
+        margin-left: 5rem;
+        margin-top: -19rem;
+        right: 1rem;
+    }
+
+    p.view-second-sub-head {
+        text-align: left;
+        font-size: 0.5rem;
+        font-weight: 500;
+    }
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 64.5%;
+        right: 71.5%;
+    }
+
+    .luxury-btn2 {
+        top: 84%;
+        right: 0rem !important;
+    }
+
+    .thankyou-section h2 {
+        font-size: 1.7rem;
+        padding-top: 1rem;
+    }
+
+    .thankyou-section p {
+        font-size: 1rem;
+    }
+
+    .thankyou-section {
+        height: 800px;
+    }
+
+    .view-second-head sup {
+        font-size: 0.4rem;
+        top: 1.5em;
+        left: -3.6rem;
+    }
+
+    .view-second-head {
+        font-size: 0.6rem;
+        width: 7rem;
+        padding-left: 0rem;
+    }
+
+    .view-second-head sup {
+        font-size: 0.5rem;
+        top: -10px;
+        left: 0;
+    }
+
+    .view-second-head {
+        font-size: 0.8rem;
+        width: 6.5rem;
+        padding-left: 0rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .view-first-head {
+        font-size: 0.6rem;
+        font-weight: 400;
+        text-align: left !important;
+        margin-bottom: 0.6rem;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .view-flex {
+        border: none;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .view-flex .info:not(:last-child)::after {
+        /* background-color: rgb(0 0 0 / 0%); */
+    }
+
+    .border-btm {
+        flex-wrap: wrap;
+    }
+
+    .info1 {
+        width: 100% !important;
+    }
+
+    .view-first-head {
+        text-align: left !important;
+    }
+
+    .box1 {
+        margin-bottom: -5rem;
+    }
+
+    .min-hght {
+        min-height: 30rem !important;
+    }
+}
+
+@media screen and (max-width: 350px) {
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 65.5%;
+        right: 71.5%;
+    }
+
+    .luxury-btn2 {
+        top: 84.5%;
+        right: 0rem !important;
+    }
+}
+
+@media screen and (max-width: 330px) {
+
+    .luxury-btn1,
+    .luxury-btn2 {
+        position: absolute;
+        top: 67.8%;
+        right: 71.5%;
+    }
+
+    .luxury-btn2 {
+        top: 85.5%;
+        right: 0rem !important;
+    }
+}
+
+@media screen and (min-width:544px) and (max-width:600px) {
+    .ftp_img {
+        margin-top: -1rem;
+    }
+}
+
+@media screen and (min-width:601px) and (max-width:992px) {
+    .ftp_img {
+        margin-top: -2rem;
+    }
+}
